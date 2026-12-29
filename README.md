@@ -1,4 +1,4 @@
-# Tuwaiq app (Capston3)
+# Tuwaiq app (Capstone3)
 
 A mobile app concept for Tuwaiq Academy, designed as our Capstone 3 project in the UX/UI Design bootcamp.
 
