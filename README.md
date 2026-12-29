@@ -4,7 +4,7 @@ A mobile app concept for Tuwaiq Academy, designed as our Capstone 3 project in t
 
 ## Project links
 
-**Figma (app design and prototype):** https://www.figma.com/design/OD6MeEh4kuahqIC4h1XMyD
+**Figma (app design, prototype, design system, Case study):** https://www.figma.com/design/OD6MeEh4kuahqIC4h1XMyD
 
 **FigJam (research board):** https://www.figma.com/board/aTK3DP7bJzTAx2yZ4EwVCr/final-project
 
